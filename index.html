@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perseverance Dlamini | Front-End Developer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700;800&family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+    <div class="bg-blobs"><span></span><span></span></div>
+    <div class="sparkle-field" id="sparkle-field"></div>
+
+    <header class="banner" id="home">
+        <nav class="nav-bar">
+            <h1 class="logo"><a href="#home">PD <i class="fa-solid fa-heart"></i></a></h1>
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="hamburger"><span></span><span></span></label>
+            <ul class="nav-items">
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#certificates">Certificates</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="cv/Perseverance-Dlamini-CV.pdf" download class="nav-cv-btn wiggle"><i class="fa-solid fa-download"></i> My CV</a></li>
+            </ul>
+            <label for="menu-toggle" class="overlay"></label>
+        </nav>
+
+        <div class="hero" id="about">
+            <div class="hero-text reveal">
+                <p class="greeting">hello,l'm ♡</p>
+                <h2 class="first-heading">Perseverance Dlamini</h2>
+                <h3 class="typing"><i class="fa-solid fa-laptop-code"></i> Front-End Developer</h3>
+                <p>I craft soft, bold & aesthetic <strong>web experiences</strong> that blend girly elegance with clean code.</p>
+                <div class="hero-btns">
+                    <a href="#contact" class="btn primary-btn magnetic"><i class="fa-solid fa-sparkles"></i> Let's Build Magic</a>
+                    <a href="cv/Perseverance-Dlamini-CV.pdf" download class="btn secondary-btn magnetic"><i class="fa-solid fa-file-heart"></i> Download CV</a>
+                </div>
+            </div>
+            <div class="profile-img reveal delay-1 tilt">
+                <div class="img-glow"></div>
+                <div class="img-ring"></div>
+                <div class="img-ring2"></div>
+                <img src="img/profileimg.png" alt="Perseverance">
+                <span class="float-icon heart1"><i class="fa-solid fa-heart"></i></span>
+                <span class="float-icon star1"><i class="fa-solid fa-star"></i></span>
+                <span class="float-icon sparkle1"><i class="fa-solid fa-wand-magic-sparkles"></i></span>
+                <span class="float-icon bow1">🎀</span>
+            </div>
+        </div>
+        <div class="scroll-down"><span></span>scroll</div>
+    </header>
+
+    <main>
+        <section class="container" id="skills">
+            <h2 class="section-title reveal shimmer-text"><i class="fa-solid fa-gem"></i> My Skills & Passion</h2>
+            <ul class="values-list reveal">
+                <li class="bounce-in"><i class="fa-solid fa-code"></i> Writing elegant, scalable code</li>
+                <li class="bounce-in d1"><i class="fa-solid fa-mobile-screen"></i> Mobile-first responsive design</li>
+                <li class="bounce-in d2"><i class="fa-solid fa-palette"></i> UI with personality & polish</li>
+                <li class="bounce-in d3"><i class="fa-solid fa-handshake"></i> Creative collaboration</li>
+            </ul>
+            <div class="skills-cards-container">
+                <div class="skills-card reveal tilt"><div class="card-shine"></div><i class="fa-brands fa-html5 skill-icon pop"></i><h3>HTML5</h3><div class="progress-bar"><span data-width="95%"></span></div><p>95%</p></div>
+                <div class="skills-card reveal delay-1 tilt"><div class="card-shine"></div><i class="fa-brands fa-css3-alt skill-icon pop"></i><h3>CSS3</h3><div class="progress-bar"><span data-width="90%"></span></div><p>90%</p></div>
+                <div class="skills-card reveal delay-2 tilt"><div class="card-shine"></div><i class="fa-brands fa-js skill-icon pop"></i><h3>JavaScript</h3><div class="progress-bar"><span data-width="60%"></span></div><p>60%</p></div>
+                <div class="skills-card reveal delay-3 tilt"><div class="card-shine"></div><i class="fa-brands fa-figma skill-icon pop"></i><h3>Figma</h3><div class="progress-bar"><span data-width="70%"></span></div><p>70%</p></div>
+            </div>
+        </section>
+
+        <section class="container education-section" id="education">
+            <h2 class="section-title reveal shimmer-text"><i class="fa-solid fa-graduation-cap"></i> Education</h2>
+            <div class="timeline">
+                <div class="timeline-card reveal slide-left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content tilt">
+                        <span class="year"><i class="fa-solid fa-calendar-heart"></i> 2018 - 2022</span>
+                        <h3>O' Level - ZIMSEC</h3>
+                        <p class="school">Lupane, Zimbabwe</p>
+                        <div class="olevel-grid">
+                            <div class="subject"><span>English</span><b class="grade d">D</b></div>
+                            <div class="subject"><span>History</span><b class="grade c">C</b></div>
+                            <div class="subject"><span>Lit in English</span><b class="grade c">C</b></div>
+                            <div class="subject"><span>Heritage Studies</span><b class="grade c">C</b></div>
+                            <div class="subject highlight pulse-border"><span>Lit in Ndebele</span><b class="grade a">A</b></div>
+                            <div class="subject highlight"><span>Ndebele Language</span><b class="grade b">B</b></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-card reveal slide-right delay-1">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content tilt">
+                        <span class="year"><i class="fa-solid fa-laptop-code"></i> 2023 - Present</span>
+                        <h3>Front-End in VS Code</h3>
+                        <div class="tags"><span>HTML5</span><span>CSS3</span><span>JS</span><span>Responsive</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="container certificates-section" id="certificates">
+            <h2 class="section-title reveal shimmer-text"><i class="fa-solid fa-award"></i> Certificates</h2>
+            <div class="certificates-grid">
+                <article class="certificate-card reveal tilt"><div class="cert-top"><i class="fa-solid fa-palette"></i><span>Design</span></div><h3>UI/UX Fundamentals</h3><p class="issuer">Coursera</p><div class="cert-hover"><a href="#">View ♡</a></div><div class="confetti"></div></article>
+                <article class="certificate-card reveal delay-1 tilt"><div class="cert-top"><i class="fa-brands fa-css3-alt"></i><span>Code</span></div><h3>Responsive Web Design</h3><p class="issuer">freeCodeCamp</p><div class="cert-hover"><a href="#">View ♡</a></div><div class="confetti"></div></article>
+                <article class="certificate-card reveal delay-2 tilt"><div class="cert-top"><i class="fa-solid fa-code"></i><span>Dev</span></div><h3>Front-End Dev</h3><p class="issuer">Meta</p><div class="cert-hover"><a href="#">View ♡</a></div><div class="confetti"></div></article>
+            </div>
+        </section>
+
+        <section class="projects" id="projects">
+            <h2 class="section-title reveal shimmer-text"><i class="fa-solid fa-heart"></i> My VS Code Projects</h2>
+            <div class="project-container">
+                <article class="project-card reveal tilt"><div class="project-images"><img src="img/todo.png" alt="todo"><div class="img-overlay"><i class="fa-solid fa-list-check"></i></div></div><div class="project-info"><h3>Pink To-Do List</h3><p>VS Code + localStorage, pastel animations.</p><div class="project-tags"><span>HTML</span><span>CSS</span><span>JS</span></div><div class="project-links"><a class="project-btn magnetic" href="#">Live</a><a class="project-btn secondary magnetic" href="#">Code</a></div></div><div class="card-glow"></div></article>
+                <article class="project-card reveal delay-1 tilt"><div class="project-images"><img src="img/guessing.png" alt="game"><div class="img-overlay"><i class="fa-solid fa-dice"></i></div></div><div class="project-info"><h3>Number Guessing Game</h3><p>Guess 1-100, confetti win effect, built in VS Code.</p><div class="project-tags"><span>JS</span><span>Game</span><span>Animations</span></div><div class="project-links"><a class="project-btn magnetic" href="#">Play</a><a class="project-btn secondary magnetic" href="#">Code</a></div></div><div class="card-glow"></div></article>
+                <article class="project-card reveal delay-2 tilt"><div class="project-images"><img src="img/foundrlink.png" alt="foundrlink"><div class="img-overlay"><i class="fa-solid fa-link"></i></div></div><div class="project-info"><h3>FoundrLink</h3><p>Founder connect landing, HTML & CSS only, glassmorphism.</p><div class="project-tags"><span>HTML5</span><span>CSS3</span><span>Grid</span></div><div class="project-links"><a class="project-btn magnetic" href="#">Live</a><a class="project-btn secondary magnetic" href="#">Code</a></div></div><div class="card-glow"></div></article>
+                <article class="project-card reveal delay-3 tilt"><div class="project-images"><img src="img/app2.png" alt="app"><img src="img/app3.png" alt="app2"></div><div class="project-info"><h3>FixMyOrder</h3><p>Restaurant ordering system to stop wrong orders.</p><div class="project-tags"><span>HTML</span><span>CSS</span></div><div class="project-links"><a class="project-btn magnetic" href="#">Live</a><a class="project-btn secondary magnetic" href="#">Code</a></div></div><div class="card-glow"></div></article>
+            </div>
+        </section>
+
+        <section class="contact-me" id="contact">
+            <div class="contact-hearts"><span>♡</span><span>♡</span><span>♡</span><span>♡</span><span>♡</span><span>♡</span></div>
+            <div class="contact-container reveal zoom-in">
+                <h2 class="section-title light shimmer-text-light"><i class="fa-solid fa-envelope-open-heart"></i> Let's Chat, Gorgeous!</h2>
+                <div class="contact-content">
+                    <div class="contact-info reveal slide-left">
+                        <h3>Let's Connect <i class="fa-solid fa-heart beat"></i></h3>
+                        <p class="hover-shake"><i class="fa-solid fa-envelope"></i> dlaminiperseverance932@gmail.com</p>
+                        <p class="hover-shake"><i class="fa-solid fa-phone"></i> +263 78 098 5253</p>
+                        <p class="hover-shake"><i class="fa-solid fa-location-dot"></i> Lupane-Gwaai, Zimbabwe</p>
+                        <a href="cv/Perseverance-Dlamini-CV.pdf" download class="btn primary-btn cv-big wiggle"><i class="fa-solid fa-download"></i> Download My CV</a>
+                        <div class="mini-hearts"><i class="fa-solid fa-heart"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-sparkles"></i><i>🎀</i></div>
+                    </div>
+                    <form class="contact-form reveal slide-right delay-1" action="#">
+                        <div class="input-group floating"><input type="text" required placeholder=" "><label>Your Name</label><span class="input-bar"></span></div>
+                        <div class="input-group floating"><input type="email" required placeholder=" "><label>Email</label><span class="input-bar"></span></div>
+                        <div class="input-group floating"><textarea rows="5" required placeholder=" "></textarea><label>Your Message</label><span class="input-bar"></span></div>
+                        <button type="submit" class="submit-btn magnetic"><span class="btn-text"><i class="fa-solid fa-paper-plane"></i> Send Message <i class="fa-solid fa-heart"></i></span><span class="btn-wave"></span></button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer><div class="social-icons">
+        <a class="tilt" href="https://facebook.com/yourusername" target="_blank">
+            <i class="fa-brands fa-facebook"></i></a>
+        <a class="tilt" href="https://wa.me/0780985253" target="_blank">
+            <i class="fa-brands fa-whatsapp"></i></a>
+            <a class="tilt" href=""><i class="fa-brands fa-linkedin"></i></a><a class="tilt" href="https://"><i class="fa-brands fa-instagram"></i></a></div><p>© 2026 PD • Made with <i class="fa-solid fa-heart pulse-heart"></i> and infinite sparkles</p></footer>
+
+<script>
+const reveals=document.querySelectorAll('.reveal');
+const obs=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('active');e.target.querySelectorAll('.progress-bar span').forEach(b=>b.style.width=b.dataset.width)}})},{threshold:0.12});reveals.forEach(r=>obs.observe(r));
+const dot=document.querySelector('.cursor-dot'),outline=document.querySelector('.cursor-outline');
+window.addEventListener('mousemove',e=>{dot.style.left=e.clientX+'px';dot.style.top=e.clientY+'px';outline.animate({left:e.clientX+'px',top:e.clientY+'px'},{duration:400,fill:'forwards'})});
+document.querySelectorAll('.magnetic').forEach(btn=>{btn.addEventListener('mousemove',e=>{const r=btn.getBoundingClientRect();btn.style.transform=`translate(${(e.clientX-(r.left+r.width/2))*.25}px,${(e.clientY-(r.top+r.height/2))*.35}px)`});btn.addEventListener('mouseleave',()=>btn.style.transform='translate(0,0)')});
+const field=document.getElementById('sparkle-field');for(let i=0;i<18;i++){let s=document.createElement('span');s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=Math.random()*6+'s';field.appendChild(s)}
+document.addEventListener('click',e=>{let h=document.createElement('div');h.className='click-heart';h.style.left=e.clientX+'px';h.style.top=e.clientY+'px';h.innerHTML='♡';document.body.appendChild(h);setTimeout(()=>h.remove(),1000)});
+document.querySelectorAll('.tilt').forEach(card=>{card.addEventListener('mousemove',e=>{const r=card.getBoundingClientRect();const x=e.clientX-r.left,y=e.clientY-r.top;card.style.setProperty('--mx',`${x}px`);card.style.setProperty('--my',`${y}px`);card.style.transform=`perspective(900px) rotateX(${(y-r.height/2)/-18}deg) rotateY(${(x-r.width/2)/18}deg) translateZ(10px)`});card.addEventListener('mouseleave',()=>{card.style.transform='perspective(900px) rotateX(0) rotateY(0) translateZ(0)'})});
+</script>
+</body>
+</html>
